@@ -1,0 +1,5 @@
+Please don't laugh at me when coming across this repo. I am currently trying to learn git, cpp and dsa all in one. This will be the thing used to keep track of the progress.
+
+Professor Son please don't scold me;-;
+
+26/8/2025: Pushed this and hello world to github.
