@@ -1,3 +1,6 @@
+//Problem def:
+//Given a number, write a program that returns its multiplication table
+//Example: Input: 3 -> output: 3*1=3 3*2=6 ... 3*10=30
 #include <iostream>
 using namespace std;
 
