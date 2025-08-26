@@ -3,3 +3,5 @@ Please don't laugh at me when coming across this repo. I am currently trying to 
 Professor Son please don't scold me;-;
 
 11:15 AM 26/8/2025: Pushed this and hello world to github.
+
+7:18 PM 26/8/2025: Solved the multiplication table problem
